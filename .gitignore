@@ -24,8 +24,31 @@ dist-ssr
 *.sw?
 
 
+# Python
 .env
 .venv
 venv/
 __pycache__/
-__init__.py
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Загруженные пользователями проекты (runtime-данные)
+storage/
+
+# Данные и логи БД/Redis
+dump.rdb
+*.sqlite3
+
+# ОС
+Thumbs.db
+Desktop.ini

@@ -1,6 +1,6 @@
-from sqlalchemy.ext.asyncio import create_async_engine
+from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
 from sqlalchemy import create_engine, String
-from sqlalchemy.orm import Session, sessionmaker, DeclarativeBase
+from sqlalchemy.orm import Session, DeclarativeBase
 from app.database.config import settings
 from typing import Annotated
 
@@ -19,7 +19,7 @@ async_engine = create_async_engine(
     max_overflow = 10,
 )
 
-session_factory = sessionmaker(async_engine)
+session_factory = async_sessionmaker(async_engine, expire_on_commit=False)
 
 str_30 = Annotated[str, 30]
 

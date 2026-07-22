@@ -1,0 +1,54 @@
+.filetree,
+.filetree ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.filetree ul {
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--border);
+  margin-left: 0.55rem;
+}
+
+.filetree li {
+  margin: 0.2rem 0;
+}
+
+.node {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.6rem;
+  border-radius: 8px;
+  font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace;
+  font-size: 0.86rem;
+}
+
+.node.dir .name {
+  font-weight: 600;
+}
+
+.node.entry {
+  background: var(--green-soft-bg);
+  border: 1px solid var(--green);
+}
+
+.node .icon {
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.node .tag {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.08rem 0.4rem;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fbfaf7;
+}
+
+.node .tag.deps {
+  background: #8a6d34;
+}
